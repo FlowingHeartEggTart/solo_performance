@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# 原始素材（已整理进 public/，不入库）
+/lyra_music.m4a
+/lyra-favicon.svg
+/生活图片/
+/运动图片/
